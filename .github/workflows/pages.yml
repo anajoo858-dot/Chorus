@@ -21,7 +21,7 @@ jobs:
         with:
           targets: wasm32-unknown-unknown
       - name: Install Dioxus CLI
-        run: cargo install dioxus-cli --locked
+        run: cargo install dioxus-cli --version 0.7.10 --locked
       - name: Build Chorus for web
         run: dx build --release --platform web
       - name: Upload Pages artifact
