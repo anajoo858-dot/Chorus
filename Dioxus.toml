@@ -1,0 +1,14 @@
+[application]
+name = "chorus"
+asset_dir = "assets"
+
+[web.app]
+title = "Chorus"
+base_path = "Chorus"
+
+[web.watcher]
+reload_html = true
+watch_path = ["src", "assets"]
+
+[web.resource]
+style = ["main.css"]
