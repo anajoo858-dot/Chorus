@@ -94,7 +94,7 @@ fn App() -> Element {
 
             section { class: "chat-panel",
                 header { class: "topbar",
-                    button { class: "mobile-menu icon-button", onclick: move |_| mobile_nav_open.toggle(), title: "Open navigation", Users { size: 19 } }
+                    button { class: "mobile-menu icon-button", onclick: move |_| mobile_nav_open.set(!mobile_nav_open()), title: "Open navigation", Users { size: 19 } }
                     div { class: "channel-title",
                         Hash { size: 19 }
                         strong { "{channel_name}" }
