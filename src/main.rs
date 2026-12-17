@@ -1,6 +1,6 @@
 use dioxus::prelude::*;
 use dioxus_icons::lucide::{
-    Bell, Compass, Hash, Headphones, Inbox, MessageCircle, Mic, MoreHorizontal,
+    Bell, Compass, Ellipsis, Hash, Headphones, Inbox, MessageCircle, Mic,
     Paperclip, Plus, Search, Send, Settings, Smile, Users, Volume2,
 };
 
@@ -45,7 +45,7 @@ fn App() -> Element {
                         strong { "Chorus Community" }
                         span { "Your space" }
                     }
-                    button { class: "icon-button", title: "Workspace options", MoreHorizontal { size: 18 } }
+                    button { class: "icon-button", title: "Workspace options", Ellipsis { size: 18 } }
                 }
                 div { class: "sidebar-search",
                     Search { size: 16 }
